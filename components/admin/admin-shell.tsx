@@ -8,6 +8,7 @@ import {
   Menu,
   PanelLeft,
   Shield,
+  Users,
   X,
 } from "lucide-react";
 import Link from "next/link";
@@ -25,7 +26,7 @@ const links: {
 }[] = [
   { href: "/admin", label: "Overview", icon: LayoutDashboard, match: "exact" },
   { href: "/admin/analytics", label: "Analytics", icon: LineChart, match: "prefix" },
-  { href: "/admin/moderation", label: "Moderation", icon: Shield, match: "prefix" },
+  { href: "/admin/moderation", label: "Audit logs", icon: Shield, match: "prefix" },
   {
     href: "/admin/subscriptions",
     label: "Subscriptions",
@@ -38,6 +39,7 @@ const links: {
     icon: AlertTriangle,
     match: "prefix",
   },
+  { href: "/admin/users", label: "Users", icon: Users, match: "prefix" },
 ];
 
 function navActive(pathname: string, href: string, match: "exact" | "prefix") {
